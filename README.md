@@ -1,24 +1,14 @@
-# README
+My Contact Book App
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+This is a contact management application built with Ruby on Rails.
+It allows users to store and organize personal contacts.
 
-Things you may want to cover:
+Features:
+- Create: Add new contacts with Name, Phone Number, and Email.
+- Read: View a list of all contacts or details for a specific person.
+- Update: Edit contact information easily.
+- Delete: Remove contacts from the list.
 
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+Built with:
+- Ruby on Rails
+- SQLite Database
